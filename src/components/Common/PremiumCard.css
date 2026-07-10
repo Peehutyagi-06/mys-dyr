@@ -1,0 +1,213 @@
+.premium-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.78);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(212,175,55,.12);
+
+    border-radius:32px;
+
+    padding:42px;
+
+    transition:.45s ease;
+
+    box-shadow:
+    0 20px 55px rgba(0,0,0,.05);
+
+}
+
+/* Gold Light */
+
+.premium-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        135deg,
+        transparent,
+        rgba(212,175,55,.06),
+        transparent
+    );
+
+    opacity:0;
+
+    transition:.45s;
+
+}
+
+.premium-card:hover{
+
+    transform:translateY(-12px);
+
+    border-color:#D4AF37;
+
+    box-shadow:
+
+    0 35px 80px rgba(0,0,0,.08),
+
+    0 0 60px rgba(212,175,55,.12);
+
+}
+
+.premium-card:hover::before{
+
+    opacity:1;
+
+}
+
+/* ICON */
+
+.premium-icon{
+
+    width:82px;
+
+    height:82px;
+
+    border-radius:24px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(
+    145deg,
+    rgba(212,175,55,.14),
+    rgba(255,255,255,.55)
+    );
+
+    color:#D4AF37;
+
+    margin-bottom:30px;
+
+    transition:.4s;
+
+}
+
+.premium-card:hover .premium-icon{
+
+    transform:rotate(-6deg) scale(1.08);
+
+}
+
+/* CATEGORY */
+
+.premium-category{
+
+    display:block;
+
+    margin-bottom:16px;
+
+    color:#D4AF37;
+
+    text-transform:uppercase;
+
+    letter-spacing:4px;
+
+    font-size:.75rem;
+
+    font-weight:600;
+
+}
+
+/* TITLE */
+
+.premium-card h3{
+
+    font-size:2rem;
+
+    margin-bottom:18px;
+
+    color:#111;
+
+}
+
+/* TEXT */
+
+.premium-card p{
+
+    line-height:1.9;
+
+    color:#6f6f6f;
+
+    margin-bottom:34px;
+
+}
+
+/* LINK */
+
+.premium-link{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    text-decoration:none;
+
+    color:#D4AF37;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.premium-link:hover{
+
+    gap:16px;
+
+}
+
+/* DARK MODE */
+
+body.dark-theme .premium-card{
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:none;
+
+}
+
+body.dark-theme .premium-card h3{
+
+    color:white;
+
+}
+
+body.dark-theme .premium-card p{
+
+    color:#bcbcbc;
+
+}
+
+body.dark-theme .premium-icon{
+
+    background:rgba(212,175,55,.12);
+
+    color:#E7C65B;
+
+}
+
+body.dark-theme .premium-card:hover{
+
+    border-color:#E7C65B;
+
+    box-shadow:
+
+    0 0 40px rgba(231,198,91,.10);
+
+}

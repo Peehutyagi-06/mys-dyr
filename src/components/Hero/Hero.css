@@ -1,0 +1,437 @@
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: linear-gradient(180deg, #faf8f5 0%, #ffffff 100%);
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+/* =========================================
+   LEFT
+========================================= */
+
+.hero-content {
+  flex: 1;
+  max-width: 620px;
+  z-index: 2;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 12px 24px;
+
+  border-radius: 999px;
+
+  background: rgba(255,255,255,.7);
+
+  border: 1px solid rgba(212,175,55,.25);
+
+  backdrop-filter: blur(14px);
+
+  color: #C9A227;
+
+  font-size: .82rem;
+
+  font-weight: 600;
+
+  letter-spacing: 2px;
+
+  margin-bottom: 28px;
+}
+
+.hero-title {
+
+  font-size: clamp(4rem,7vw,6.2rem);
+
+  line-height: .95;
+
+  margin-bottom: 28px;
+
+  font-weight: 700;
+
+  color: #111;
+
+}
+
+.hero-title span{
+
+  color:#D4AF37;
+
+}
+
+.hero-description{
+
+  font-size:1.1rem;
+
+  line-height:1.9;
+
+  color:#666;
+
+  margin-bottom:40px;
+
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.hero-buttons{
+
+  display:flex;
+
+  gap:18px;
+
+  flex-wrap:wrap;
+
+  margin-bottom:55px;
+
+}
+
+.primary-btn{
+
+  padding:18px 38px;
+
+  border:none;
+
+  border-radius:999px;
+
+  background:linear-gradient(135deg,#D4AF37,#F1D87A);
+
+  color:white;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:.35s;
+
+  box-shadow:0 15px 35px rgba(212,175,55,.35);
+
+}
+
+.primary-btn:hover{
+
+  transform:translateY(-4px);
+
+}
+
+.secondary-btn{
+
+  padding:18px 36px;
+
+  border-radius:999px;
+
+  border:1px solid #D4AF37;
+
+  background:white;
+
+  color:#111;
+
+  cursor:pointer;
+
+  font-weight:600;
+
+  transition:.35s;
+
+}
+
+.secondary-btn:hover{
+
+  background:#D4AF37;
+
+  color:white;
+
+}
+
+/* =========================================
+   STATS
+========================================= */
+
+.hero-stats{
+
+  display:flex;
+
+  gap:18px;
+
+  flex-wrap:wrap;
+
+}
+
+.stat-card{
+
+  padding:22px;
+
+  min-width:160px;
+
+  border-radius:24px;
+
+  background:white;
+
+  box-shadow:0 20px 45px rgba(0,0,0,.08);
+
+  border:1px solid rgba(212,175,55,.12);
+
+}
+
+.stat-card h3{
+
+  font-size:2rem;
+
+  color:#D4AF37;
+
+  margin-bottom:8px;
+
+}
+
+.stat-card p{
+
+  color:#777;
+
+}
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.hero-image{
+
+  flex:1;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  position:relative;
+
+}
+
+.hero-image img{
+
+  width:100%;
+
+  max-width:560px;
+
+  animation:floatImage 6s ease-in-out infinite;
+
+  filter:drop-shadow(0 40px 70px rgba(0,0,0,.12));
+
+}
+
+/* =========================================
+   GLOW
+========================================= */
+
+.hero-glow{
+
+  position:absolute;
+
+  width:450px;
+
+  height:450px;
+
+  border-radius:50%;
+
+  filter:blur(120px);
+
+  opacity:.18;
+
+}
+
+.hero-glow-left{
+
+  top:-100px;
+
+  left:-100px;
+
+  background:#F6DE82;
+
+}
+
+.hero-glow-right{
+
+  bottom:-120px;
+
+  right:-120px;
+
+  background:#D4AF37;
+
+}
+
+/* =========================================
+   ANIMATION
+========================================= */
+
+@keyframes floatImage{
+
+  0%{
+
+    transform:translateY(0px);
+
+  }
+
+  50%{
+
+    transform:translateY(-18px);
+
+  }
+
+  100%{
+
+    transform:translateY(0px);
+
+  }
+
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media(max-width:992px){
+
+.hero{
+
+padding-top:130px;
+
+}
+
+.hero-container{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+.hero-description{
+
+margin:auto;
+
+margin-bottom:35px;
+
+}
+
+.hero-buttons{
+
+justify-content:center;
+
+}
+
+.hero-stats{
+
+justify-content:center;
+
+}
+
+.hero-image img{
+
+max-width:420px;
+
+}
+
+}
+
+/* =========================================
+   DARK MODE
+========================================= */
+
+body.dark-theme .hero{
+
+background:#0e0e0e;
+
+}
+
+body.dark-theme .hero-title{
+
+color:white;
+
+}
+
+body.dark-theme .hero-title span{
+
+color:#E7C65B;
+
+}
+
+body.dark-theme .hero-description{
+
+color:#bcbcbc;
+
+}
+
+body.dark-theme .hero-badge{
+
+background:rgba(255,255,255,.05);
+
+border:1px solid rgba(231,198,91,.2);
+
+color:#E7C65B;
+
+}
+
+body.dark-theme .secondary-btn{
+
+background:transparent;
+
+color:white;
+
+border:1px solid #E7C65B;
+
+}
+
+body.dark-theme .secondary-btn:hover{
+
+background:#E7C65B;
+
+color:#111;
+
+}
+
+body.dark-theme .stat-card{
+
+background:#171717;
+
+border:1px solid rgba(255,255,255,.08);
+
+box-shadow:none;
+
+}
+
+body.dark-theme .stat-card p{
+
+color:#bdbdbd;
+
+}
+
+body.dark-theme .hero-glow-left{
+
+background:#FFD54A;
+
+opacity:.12;
+
+}
+
+body.dark-theme .hero-glow-right{
+
+background:#D4AF37;
+
+opacity:.12;
+
+}

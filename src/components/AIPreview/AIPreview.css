@@ -1,0 +1,125 @@
+.ai-preview {
+  padding: 140px 8%;
+  background: #faf9f6;
+}
+
+.ai-preview .container {
+  max-width: 1250px;
+  margin: auto;
+}
+
+.ai-preview .section-tag {
+  text-align: center;
+  color: #D4AF37;
+  letter-spacing: 4px;
+  font-size: .85rem;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.ai-preview h2 {
+  text-align: center;
+  font-size: 3.2rem;
+  font-family: "Playfair Display", serif;
+  color: #121212;
+  margin-bottom: 70px;
+  line-height: 1.2;
+}
+
+.preview-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.upload-box,
+.analysis-card {
+
+  background: white;
+
+  border-radius: 30px;
+
+  border: 1px solid rgba(212,175,55,.15);
+
+  padding: 45px;
+
+  min-height: 420px;
+
+  box-shadow: 0 20px 60px rgba(0,0,0,.05);
+
+  transition: .35s;
+
+}
+
+.upload-box:hover,
+.analysis-card:hover{
+
+  transform: translateY(-8px);
+
+}
+
+.upload-box{
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  flex-direction:column;
+
+}
+
+.upload-box h3{
+
+  font-size:2rem;
+
+  margin-bottom:15px;
+
+  font-family:"Playfair Display",serif;
+
+}
+
+.upload-box p{
+
+  color:#777;
+
+}
+
+.analysis-card h4{
+
+  font-size:2rem;
+
+  margin-bottom:30px;
+
+  font-family:"Playfair Display",serif;
+
+}
+
+.analysis-card ul{
+
+  list-style:none;
+
+  padding:0;
+
+}
+
+.analysis-card li{
+
+  margin-bottom:18px;
+
+  font-size:1.05rem;
+
+  color:#444;
+
+}
+
+@media(max-width:900px){
+
+.preview-box{
+
+grid-template-columns:1fr;
+
+}
+
+}

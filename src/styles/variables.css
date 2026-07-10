@@ -1,0 +1,49 @@
+:root {
+
+  /* ===========================
+      LIGHT THEME
+  =========================== */
+
+  --background: #FCFAF5;
+  --surface: #FFFFFF;
+
+  --text: #121212;
+  --text-secondary: #6F6F6F;
+
+  --gold: #D4AF37;
+  --rose: #E8B4B8;
+
+  --border: rgba(212,175,55,.15);
+
+  --shadow: 0 15px 45px rgba(0,0,0,.08);
+
+  --heading-font: "Playfair Display", serif;
+  --body-font: "Poppins", sans-serif;
+
+  --transition: .35s ease;
+
+}
+
+/* ===========================
+      DARK THEME
+=========================== */
+
+.dark-theme{
+
+  --background:#121212;
+
+  --surface:#1A1A1A;
+
+  --text:#FAF9F6;
+
+  --text-secondary:#C8C8C8;
+
+  --gold:#D4AF37;
+
+  --rose:#E8B4B8;
+
+  --border:rgba(212,175,55,.18);
+
+  --shadow:0 15px 45px rgba(0,0,0,.45);
+
+}

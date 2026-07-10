@@ -1,0 +1,85 @@
+.how-it-works {
+  padding: 140px 8%;
+  background: linear-gradient(to bottom, #fffdf8, #f9f6ef);
+}
+
+.how-it-works .container {
+  max-width: 1250px;
+  margin: auto;
+}
+
+.section-tag {
+  text-align: center;
+  color: #c9a227;
+  font-size: 0.85rem;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.how-it-works h2 {
+  text-align: center;
+  font-size: 3rem;
+  font-family: "Playfair Display", serif;
+  margin-bottom: 80px;
+  color: #111;
+  line-height: 1.2;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+.step-card {
+  background: rgba(255,255,255,.75);
+  backdrop-filter: blur(25px);
+  border: 1px solid rgba(201,162,39,.18);
+  border-radius: 30px;
+  padding: 45px 35px;
+  transition: .4s;
+  box-shadow: 0 20px 60px rgba(0,0,0,.05);
+}
+
+.step-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 70px rgba(201,162,39,.15);
+}
+
+.step-card span {
+  display: inline-flex;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#e7c74b,#c79c16);
+  color: white;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.step-card h3 {
+  font-size: 1.6rem;
+  margin-bottom: 18px;
+  color: #111;
+  font-family: "Playfair Display", serif;
+}
+
+.step-card p {
+  color: #666;
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+@media (max-width:900px) {
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .how-it-works h2 {
+    font-size: 2.3rem;
+  }
+}

@@ -1,0 +1,204 @@
+.ai-showcase{
+
+    padding:120px 0;
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:var(--background);
+
+}
+
+.ai-showcase::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+    height:500px;
+
+    background:radial-gradient(circle,#D4AF3725,transparent 70%);
+
+    top:-150px;
+    right:-150px;
+
+    border-radius:50%;
+
+    pointer-events:none;
+
+}
+
+.ai-showcase-container{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    align-items:center;
+
+    gap:70px;
+
+}
+
+.ai-showcase-content h2{
+
+    font-size:3.4rem;
+
+    line-height:1.15;
+
+    margin-bottom:28px;
+
+}
+
+.ai-showcase-content p{
+
+    font-size:1.08rem;
+
+    color:var(--gray);
+
+    line-height:1.9;
+
+    margin-bottom:35px;
+
+}
+
+.ai-feature-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.ai-feature{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+}
+
+.ai-feature-icon{
+
+    width:58px;
+    height:58px;
+
+    border-radius:18px;
+
+    background:rgba(212,175,55,.12);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:#D4AF37;
+
+}
+
+.ai-feature-text h4{
+
+    margin-bottom:6px;
+
+}
+
+.ai-feature-text p{
+
+    margin:0;
+
+    color:var(--gray);
+
+    font-size:.96rem;
+
+}
+
+.ai-preview{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.ai-preview-card{
+
+    width:100%;
+
+    max-width:470px;
+
+    background:var(--card);
+
+    border-radius:34px;
+
+    padding:35px;
+
+    border:1px solid rgba(212,175,55,.15);
+
+    box-shadow:0 20px 60px rgba(0,0,0,.05);
+
+}
+
+.ai-preview-image{
+
+    width:100%;
+
+    border-radius:24px;
+
+    overflow:hidden;
+
+}
+
+.ai-preview-image img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+body.dark-theme .ai-showcase{
+
+    background:#0d0d0d;
+
+}
+
+body.dark-theme .ai-preview-card{
+
+    background:#171717;
+
+    border:1px solid rgba(231,198,91,.15);
+
+    box-shadow:none;
+
+}
+
+@media(max-width:992px){
+
+.ai-showcase-container{
+
+grid-template-columns:1fr;
+
+}
+
+.ai-showcase-content{
+
+text-align:center;
+
+}
+
+.ai-feature{
+
+justify-content:center;
+
+}
+
+}

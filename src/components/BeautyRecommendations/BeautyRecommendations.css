@@ -1,0 +1,241 @@
+.beauty-report{
+
+    padding:220px 0 140px;
+
+    background:var(--background);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.beauty-report::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:600px;
+
+    height:600px;
+
+    right:-180px;
+
+    top:-200px;
+
+    border-radius:50%;
+
+    background:radial-gradient(circle,rgba(212,175,55,.08),transparent 70%);
+
+}
+
+.beauty-report-container{
+
+    display:grid;
+
+    grid-template-columns:1.1fr .9fr;
+
+    gap:70px;
+
+    align-items:center;
+
+}
+
+.report-left{
+
+    padding-top:20px;
+
+}
+
+.report-left h2{
+
+    font-size:3.6rem;
+
+    margin:18px 0 25px;
+
+    line-height:1.1;
+
+}
+
+.report-left p{
+
+    color:var(--gray);
+
+    line-height:1.9;
+
+    margin-bottom:40px;
+
+    max-width:600px;
+
+}
+
+.report-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.report-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    padding:22px 28px;
+
+    background:var(--card);
+
+    border-radius:22px;
+
+    border:1px solid rgba(212,175,55,.12);
+
+    transition:.35s;
+
+}
+
+.report-item:hover{
+
+    transform:translateX(8px);
+
+    border-color:#D4AF37;
+
+}
+
+.report-item svg{
+
+    color:#D4AF37;
+
+}
+
+.report-card{
+
+    background:#171717;
+
+    border-radius:36px;
+
+    padding:50px;
+
+    text-align:center;
+
+    border:1px solid rgba(212,175,55,.12);
+
+}
+
+.report-header span{
+
+    color:#D4AF37;
+
+    letter-spacing:4px;
+
+    font-size:.8rem;
+
+}
+
+.report-header h1{
+
+    font-size:4.6rem;
+
+    color:#D4AF37;
+
+    margin:20px 0 30px;
+
+}
+
+.score-circle{
+
+    width:220px;
+
+    height:220px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#D4AF37,#F6E49D);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    box-shadow:0 0 70px rgba(212,175,55,.25);
+
+}
+
+.score-inner{
+
+    width:165px;
+
+    height:165px;
+
+    border-radius:50%;
+
+    background:#111;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.score-inner span{
+
+    font-size:3rem;
+
+    color:#D4AF37;
+
+    font-weight:700;
+
+}
+
+.report-footer{
+
+    margin-top:35px;
+
+}
+
+.report-footer h4{
+
+    margin-bottom:8px;
+
+}
+
+body.dark-theme .beauty-report{
+
+    background:#0d0d0d;
+
+}
+
+@media(max-width:1000px){
+
+.beauty-report-container{
+
+grid-template-columns:1fr;
+
+}
+
+.report-left{
+
+text-align:center;
+
+}
+
+.report-left p{
+
+margin:auto;
+
+margin-bottom:40px;
+
+}
+
+}

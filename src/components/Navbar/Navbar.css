@@ -1,0 +1,419 @@
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+
+    position:fixed;
+
+    top:18px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:min(1280px,94%);
+
+    z-index:1000;
+
+    padding:16px 28px;
+
+    border-radius:22px;
+
+    transition:all .45s ease;
+
+}
+
+/* =========================
+   GLASS EFFECT
+========================= */
+
+.navbar-scrolled{
+
+    background:rgba(255,255,255,.72);
+
+    backdrop-filter:blur(22px);
+
+    -webkit-backdrop-filter:blur(22px);
+
+    border:1px solid rgba(212,175,55,.15);
+
+    box-shadow:
+
+    0 12px 40px rgba(0,0,0,.08);
+
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.navbar-container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+/* =========================
+   LEFT
+========================= */
+
+.navbar-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:2rem;
+
+    font-weight:700;
+
+    text-decoration:none;
+
+    color:#111;
+
+    letter-spacing:1px;
+
+    transition:.35s;
+
+}
+
+.logo:hover{
+
+    color:#D4AF37;
+
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.nav-buttons{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+}
+
+.login-btn{
+
+    text-decoration:none;
+
+    color:#111;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.login-btn:hover{
+
+    color:#D4AF37;
+
+}
+
+.signup-btn{
+
+    text-decoration:none;
+
+    padding:14px 28px;
+
+    border-radius:999px;
+
+    background:linear-gradient(
+        135deg,
+        #D4AF37,
+        #F0D97A
+    );
+
+    color:white;
+
+    font-weight:600;
+
+    transition:.35s;
+
+    box-shadow:0 12px 30px rgba(212,175,55,.25);
+
+}
+
+.signup-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/* =========================
+   MENU BUTTON
+========================= */
+
+.menu-btn{
+
+    background:none;
+
+    border:none;
+
+    cursor:pointer;
+
+}
+
+/* =========================
+   HAMBURGER
+========================= */
+
+.hamburger{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:6px;
+
+}
+
+.hamburger span{
+
+    width:26px;
+
+    height:2px;
+
+    background:#111;
+
+    border-radius:20px;
+
+    transition:.35s;
+
+}
+
+.hamburger.open span:nth-child(1){
+
+    transform:translateY(8px) rotate(45deg);
+
+}
+
+.hamburger.open span:nth-child(2){
+
+    opacity:0;
+
+}
+
+.hamburger.open span:nth-child(3){
+
+    transform:translateY(-8px) rotate(-45deg);
+
+}
+
+/* =========================
+   SIDE MENU
+========================= */
+
+.side-menu{
+
+    position:fixed;
+
+    top:0;
+
+    left:-360px;
+
+    width:340px;
+
+    height:100vh;
+
+    background:white;
+
+    z-index:1200;
+
+    transition:.45s;
+
+    padding:35px;
+
+    box-shadow:20px 0 60px rgba(0,0,0,.08);
+
+}
+
+.side-menu.active{
+
+    left:0;
+
+}
+
+.menu-top{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:50px;
+
+}
+
+.menu-top h2{
+
+    font-size:2rem;
+
+}
+
+.close-menu{
+
+    background:none;
+
+    border:none;
+
+    font-size:24px;
+
+    cursor:pointer;
+
+}
+
+.side-menu ul{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+.side-menu li{
+
+    margin-bottom:28px;
+
+}
+
+.side-menu a{
+
+    text-decoration:none;
+
+    color:#111;
+
+    font-size:1.1rem;
+
+}
+
+.menu-bottom{
+
+    position:absolute;
+
+    bottom:40px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+/* =========================
+   OVERLAY
+========================= */
+
+.overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.35);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.35s;
+
+    z-index:1100;
+
+}
+
+.overlay.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+/* =========================
+   DARK MODE
+========================= */
+
+body.dark-theme .navbar-scrolled{
+
+    background:rgba(15,15,15,.78);
+
+    border:1px solid rgba(231,198,91,.12);
+
+}
+
+body.dark-theme .logo,
+
+body.dark-theme .login-btn,
+
+body.dark-theme .side-menu a,
+
+body.dark-theme .menu-top h2{
+
+    color:white;
+
+}
+
+body.dark-theme .hamburger span{
+
+    background:white;
+
+}
+
+body.dark-theme .side-menu{
+
+    background:#141414;
+
+}
+
+body.dark-theme .close-menu{
+
+    color:white;
+
+    background:none;
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+.navbar{
+
+padding:14px 18px;
+
+}
+
+.signup-btn{
+
+display:none;
+
+}
+
+}

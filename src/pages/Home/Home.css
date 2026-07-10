@@ -1,0 +1,100 @@
+/* ==========================================
+   FEATURE SECTION
+========================================== */
+
+.feature-section {
+  padding: 130px 0;
+  background: var(--background);
+}
+
+.section-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 70px;
+}
+
+.section-title {
+  font-size: 3rem;
+  margin-bottom: 18px;
+  color: var(--text);
+}
+
+.section-description {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+/* ==========================================
+   GRID
+========================================== */
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+/* ==========================================
+   CARD
+========================================== */
+
+.feature-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  padding: 38px;
+  transition: all .35s ease;
+  box-shadow: var(--shadow);
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--gold);
+}
+
+/* ==========================================
+   ICON
+========================================== */
+
+.feature-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(212,175,55,.08);
+  border: 1px solid rgba(212,175,55,.25);
+  margin-bottom: 28px;
+}
+
+/* ==========================================
+   TEXT
+========================================== */
+
+.feature-card h3 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  color: var(--text);
+}
+
+.feature-card p {
+  color: var(--text-secondary);
+  line-height: 1.9;
+  margin-bottom: 30px;
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+.explore-btn {
+  background: transparent;
+  color: var(--gold);
+  font-weight: 600;
+  font-size: .95rem;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.explore-btn:hover {
+  letter-spacing: 1px;
+}
